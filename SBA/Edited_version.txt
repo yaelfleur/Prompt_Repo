@@ -1,0 +1,47 @@
+Sales Performance Report
+Period: January - June
+Prepared By: Fleur Nague, Junior Analyst
+
+Overview
+Total sales from January to June were $83,500. Sales generally increased over the six-month period, with a small decline in March before recovering strongly.
+
+Monthly Sales
+January: $12,500
+February: $13,200
+March: $11,900
+April: $14,100
+May: $15,300
+June: $16,500
+
+Key Findings
+
+Sales grew from $12,500 in January to $16,500 in June, an increase of 32%.
+March was the lowest-performing month.
+Sales improved steadily from April through June.
+June recorded the highest sales.
+Product Performance
+Product C: $31,500 (Top performer)
+Product A: $30,000
+Product B: $22,000
+Product D: $10,000 (Lowest performer)
+Products C and A generated most of the revenue and were the strongest contributors to sales.
+
+Concerns
+
+Sales dropped in March, which should be investigated.
+Revenue depends heavily on Products C and A.
+Product D is significantly underperforming.
+
+Recommendations
+
+1. Review the reasons for March's sales decline.
+2. Apply successful strategies from Products C and A to other products.
+3. Increase marketing and promotional efforts for Product D.
+4. Reduce reliance on top-performing products by growing other product lines.
+5. Continue the strategies that drove growth from April to June.
+
+Executive Summary
+
+Overall sales performance was positive, with steady growth after a temporary decline in March. Product C was the best-selling product, followed closely by Product A. To support future growth, focus on improving weaker products, understanding the March decline, and expanding successful sales strategies across the product portfolio.
+
+

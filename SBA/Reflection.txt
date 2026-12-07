@@ -1,0 +1,6 @@
+I used the raw AI output and made it simpler, shorter and more readable. Human validation was necessary to present the data more effectively, and remove redundant lines from the raw Ai Output.
+
+Example 1: I summarized the overview with the most relevant information, making it more understandable.
+Example 2: I also condensed the findings and trends into "Key Findings", focusing mainly on the points that are of most interest.
+
+AI saved me close to 2hours of work, quickly analyzing the data and performing the tasks I prompted.

@@ -1,0 +1,13 @@
+I am a junior data analyst. Analyze the following sales data and identify key trends. Create a professional summary report highlighting performance patterns, top-performing products, areas of concern, and recommendations for improvement.
+Sales Data:
+January: $12,500
+February: $13,200
+March: $11,900
+April: $14,100
+May: $15,300
+June: $16,500
+Product A: $30,000 total sales
+Product B: $22,000 total sales
+Product C: $31,500 total sales
+Product D: $10,000 total sales
+Write the report in a professional business format with sections for Overview, Trends, Concerns, and Recommendations.
